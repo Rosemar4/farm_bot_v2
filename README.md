@@ -8,9 +8,9 @@ The project explores reactive navigation for agricultural robots operating near 
 
 https://github.com/user-attachments/assets/12f38394-97e0-48a4-a17e-bd8de1e3639f
 
-![Farm Bot operating in the simulated agricultural environment](https://github.com/user-attachments/assets/e417cf81-365e-42d7-9247-a38cca036478)
-
 The linked simulation demonstrates the integrated robot model and obstacle-avoidance system. The controller is configured to command forward motion at **0.5 m/s** and switch to a turn when the nearest forward-sector LiDAR return is **1.0 m or less**.
+
+![Farm Bot operating in the simulated agricultural environment](https://github.com/user-attachments/assets/e417cf81-365e-42d7-9247-a38cca036478)
 
 These are controller settings, not measured performance results. A repeatable collision-avoidance success rate, minimum clearance and traversal time have not yet been recorded.
 
