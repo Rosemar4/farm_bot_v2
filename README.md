@@ -6,19 +6,19 @@ An upgrade of my original farm robot, integrating RGB camera perception, monocul
 https://github.com/user-attachments/assets/04e08512-3de9-406a-ab45-266213522407
 
 
-## Technologies
+## Features
+- Live camera perception
+- Relative depth estimation
+- Vision-guided navigation
+- LiDAR-based obstacle avoidance
+
+## Stacks
 - ROS 2 Humble
 - Gazebo Fortress
 - Depth Anything V2
 - OpenCV
 - ONNX Runtime
 - Python
-
-## Features
-- Live camera perception
-- Relative depth estimation
-- Vision-guided navigation
-- LiDAR-based obstacle avoidance
 
 The initial simulation successfully demonstrated autonomous movement and obstacle stopping. Continuous obstacle recovery remains under development.
 
