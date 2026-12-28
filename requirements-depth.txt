@@ -1,0 +1,4 @@
+# Install in a Python 3.10 venv with --system-site-packages on Ubuntu 22.04.
+# Keep NumPy 1.x for the binary ROS Humble cv_bridge.
+numpy<2
+onnxruntime==1.20.1

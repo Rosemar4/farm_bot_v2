@@ -2,11 +2,11 @@ from setuptools import setup, find_packages
 import os
 from glob import glob
 
-package_name = 'farm_bot'
+package_name = 'farm_bot_v2'
 
 setup(
     name=package_name,
-    version='0.0.1',
+    version='0.2.0',
     packages=find_packages(exclude=['test']),
     data_files=[
         ('share/ament_index/resource_index/packages',
@@ -18,17 +18,20 @@ setup(
             glob(os.path.join('urdf', '*.xacro'))),
         (os.path.join('share', package_name, 'worlds'), 
             glob(os.path.join('worlds', '*.sdf'))),
+        (os.path.join('share', package_name, 'config'),
+            glob(os.path.join('config', '*.yaml'))),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='rosey',
-    maintainer_email='rosey@example.com',
-    description='Farm robot with obstacle avoidance',
-    license='Apache License 2.0',
+    maintainer='Rosemary Ojoawo',
+    maintainer_email='ojoaworosemary@gmail.com',
+    description='Mapless camera-led agricultural rover with LiDAR safety',
+    license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'obstacle_avoidance = farm_bot.obstacle_avoidance:main'
+            'vision = farm_bot_v2.vision_node:main',
+            'reactive_drive = farm_bot_v2.drive_node:main'
         ],
     },
 )

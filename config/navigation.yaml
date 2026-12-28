@@ -1,0 +1,26 @@
+vision:
+  ros__parameters:
+    inference_edge: 280
+    max_frame_wall_age: 2.0
+    max_image_sim_age: 2.0
+    inference_threads: 2
+    soil_weight: 0.72
+    min_soil_fraction: 0.20
+    publish_debug: true
+reactive_drive:
+  ros__parameters:
+    enable_motion: false
+    linear_speed: 0.22
+    angular_speed: 0.38
+    scan_timeout: 0.65
+    vision_timeout: 2.0
+    max_image_sim_age: 2.0
+    scan_max_sim_age: 0.65
+    min_drive_score: 0.46
+    centre_bias: 0.10
+    front_stop_x: 1.0
+    corridor_half_width: 0.50
+    pivot_radius: 0.70
+    lidar_x: 0.30
+    lidar_y: 0.0
+    turn_hold: 0.7

@@ -1,15 +1,23 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>farm_bot</name>
-  <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="rosey@todo.todo">rosey</maintainer>
-  <license>TODO: License declaration</license>
+  <name>farm_bot_v2</name>
+  <version>0.2.0</version>
+  <description>Camera-led reactive navigation with a LiDAR safety gate</description>
+  <maintainer email="ojoaworosemary@gmail.com">Rosemary Ojoawo</maintainer>
+  <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
 
   <depend>rclpy</depend>
+  <depend>cv_bridge</depend>
+  <depend>std_msgs</depend>
+  <depend>rosgraph_msgs</depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch</exec_depend>
   <depend>sensor_msgs</depend>
   <depend>geometry_msgs</depend>
   <depend>nav_msgs</depend>
